@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a reproducible, non-sensitive problem
+body:
+  - type: markdown
+    attributes:
+      value: Do not include secrets or vulnerability details. Follow SECURITY.md for security reports.
+  - type: input
+    id: version
+    attributes:
+      label: Module and version
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Sanitized reproduction steps
+    validations:
+      required: true
