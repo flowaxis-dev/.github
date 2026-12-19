@@ -6,3 +6,4 @@
 - Document verification, limitations and follow-up work. Do not merge with required checks pending.
 
 Read roadmap.md and docs/progress.md before changes and update both with scope, verification and remaining work.
+Preserve the flowaxis-merge result check and the read-only review workflow. Pin shared cross-repository workflows by commit.
