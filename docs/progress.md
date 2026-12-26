@@ -12,3 +12,7 @@ Next step — Review profile rendering and verify private reporting before a sta
 ## 2026-12-19 · F7 governance
 
 PR #1 verifies merge parents, route, secrets and applicable checks. Review the latest flowaxis-merge job on the current candidate. No ruleset was changed and no major version was published.
+
+## 2026-12-26 · Core pin
+
+The Core reusable workflows in this repository are pinned to the commit of v2.1.0, `f1f4c97c6bd4cab9e2c6f4884ad33e305330a731`. Verified by the pull request checks only. No cloud qualification.
